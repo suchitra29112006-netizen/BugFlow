@@ -1,10 +1,10 @@
-# BugFlow v3.5 — AI-Native Engineering Intelligence & Defect Management Platform
+BugFlow v3.5 — AI-Native Engineering Intelligence & Defect Management Platform
 
 BugFlow is an enterprise-grade AI-native software defect lifecycle management and engineering intelligence platform built for software teams, architects, QA leads, and engineering managers.
 
 ---
 
-## 🏗️ Production Architecture
+Production Architecture
 
 ```text
                     BUGFLOW USER
@@ -34,7 +34,7 @@ BugFlow is an enterprise-grade AI-native software defect lifecycle management an
 
 ---
 
-## 🚀 Technology Stack
+ Technology Stack
 
 - **Frontend**: React 18, Vite, Recharts, Lucide Icons, Single-Page Application (SPA) Client Routing
 - **Backend**: Python 3.13, FastAPI, SQLAlchemy 2.x, Pydantic v2, Uvicorn, Gunicorn
@@ -46,7 +46,7 @@ BugFlow is an enterprise-grade AI-native software defect lifecycle management an
 
 ---
 
-## 💻 Local Development Setup
+ Local Development Setup
 
 ### 1. Backend Setup (FastAPI)
 
@@ -78,7 +78,7 @@ Frontend development app will be running at `http://localhost:5173`.
 
 ---
 
-## ⚙️ Environment Variables
+ Environment Variables
 
 ### Backend Environment Variables (`backend/.env.example`)
 
@@ -95,7 +95,7 @@ Frontend development app will be running at `http://localhost:5173`.
 
 ---
 
-## 🌐 Production Deployment
+Production Deployment
 
 Refer to **[DEPLOYMENT.md](file:///C:/Users/suchi/.gemini/antigravity/scratch/BugFlow/DEPLOYMENT.md)** for detailed step-by-step instructions on deploying:
 1. **Frontend** on Vercel.
@@ -104,7 +104,7 @@ Refer to **[DEPLOYMENT.md](file:///C:/Users/suchi/.gemini/antigravity/scratch/Bu
 
 ---
 
-## 🔑 Default Demo Credentials
+Default Demo Credentials
 
 When `SEED_DEMO_DATA=true` (enabled by default on empty databases), BugFlow pre-seeds initial demo accounts:
 
@@ -117,7 +117,7 @@ When `SEED_DEMO_DATA=true` (enabled by default on empty databases), BugFlow pre-
 
 ---
 
-## 🔐 Security Notes
+ Security Notes
 
 - Never commit `.env` or secret files to version control (`.gitignore` protects secret files).
 - Always use HTTPS in production.
